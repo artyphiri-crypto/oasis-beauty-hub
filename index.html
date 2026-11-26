@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oasis Beauty Hub | Where Beauty Meets Luxury — Chitawira, Blantyre</title>
+  <meta
+    name="description"
+    content="Oasis Beauty Hub in Chitawira, Blantyre. Luxury makeup, nails, pedicure, waxing, body scrubbing, and wig revamping. Book online or walk in."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Announcement Bar -->
+  <div class="top-bar">
+    <p>
+      Now Open in <strong>Chitawira, Blantyre</strong> &bull; Walk-Ins Welcome &amp; Online Bookings via WhatsApp
+    </p>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <span class="brand-monogram" aria-hidden="true">O</span>
+        <span class="brand-text">
+          <strong>Oasis Beauty Hub</strong>
+          <small>Where Beauty Meets Luxury</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#services">Services</a>
+        <a href="#experience">Why Oasis</a>
+        <a href="#booking">Book Appointment</a>
+        <a href="#visit">Visit Us</a>
+        <a href="#booking" class="btn btn-gold btn-sm">Book Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Chitawira, Blantyre &bull; Salon &amp; Home Service</span>
+        <h1>Come and experience <em>beauty, relaxation</em> &amp; a little luxury.</h1>
+        <p class="hero-lead">
+          From bespoke makeup and sculpted nails to soothing pedicures, silky waxing, body scrubbing, and full wig
+          revamping — visit our Chitawira studio or let us bring the oasis to your doorstep.
+        </p>
+        <div class="hero-actions">
+          <a href="#booking" class="btn btn-gold">Book via WhatsApp</a>
+          <a href="#services" class="btn btn-outline">Explore Services &amp; Prices</a>
+        </div>
+        <div class="hero-badges">
+          <div class="badge-item">
+            <strong>Walk-Ins Welcome</strong>
+            <span>Drop in at Chitawira</span>
+          </div>
+          <div class="badge-item">
+            <strong>Home Service</strong>
+            <span>Map pin, date &amp; time booking</span>
+          </div>
+          <div class="badge-item">
+            <strong>Price Enquiries</strong>
+            <span>Instant WhatsApp quote</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="luxury-card">
+          <div class="card-crest">OASIS &bull; BLANTYRE</div>
+          <h2>Signature Treatments</h2>
+          <p class="card-subtitle">Tailored care for everyday radiance, events &amp; bridal glam.</p>
+          <ul class="signature-list">
+            <li><span>Makeup Artistry</span><em>Soft Glam &bull; Bridal &bull; Events</em></li>
+            <li><span>Nails &amp; Pedicure</span><em>Manicure &bull; Gel &bull; Spa Pedicure</em></li>
+            <li><span>Waxing &amp; Body Scrubbing</span><em>Smooth Skin &bull; Exfoliation</em></li>
+            <li><span>Wig Revamping</span><em>Wash, Treat, Restyle &amp; Customise</em></li>
+          </ul>
+          <div class="card-footer">
+            <span>WhatsApp Booking Line</span>
+            <strong>0995 840 200</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services & Price Enquiry Section -->
+  <section class="section services-section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Curated Menu</span>
+        <h2>Our Beauty Services</h2>
+        <p>
+          Select any treatment to pre-fill your booking or send a direct price charge enquiry via WhatsApp.
+        </p>
+      </div>
+
+      <div class="services-grid" id="servicesGrid">
+        <!-- Populated via app.js with service photos & action buttons -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Salon vs Home Service / Walk-In -->
+  <section class="section experience-section" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Flexible Care</span>
+        <h2>How Would You Like to Be Pampered?</h2>
+        <p>Whether you prefer our calm Chitawira space, a quick walk-in, or private home comfort, we make it effortless.</p>
+      </div>
+
+      <div class="mode-grid">
+        <article class="mode-card">
+          <span class="mode-tag">01 / Studio</span>
+          <h3>Chitawira Salon Booking</h3>
+          <p>Reserve your preferred slot in advance for a seamless, unhurried session in Chitawira, Blantyre.</p>
+          <button type="button" class="text-link select-mode-btn" data-mode="Salon Visit (Chitawira)">
+            Select Salon Booking &rarr;
+          </button>
+        </article>
+
+        <article class="mode-card">
+          <span class="mode-tag">02 / Doorstep</span>
+          <h3>Home Service</h3>
+          <p>
+            Ideal for busy schedules, groups, or special occasions. Share your address, Google Maps pin, date, and
+            time.
+          </p>
+          <button type="button" class="text-link select-mode-btn" data-mode="Home Service">
+            Book Home Service &rarr;
+          </button>
+        </article>
+
+        <article class="mode-card">
+          <span class="mode-tag">03 / Walk-In</span>
+          <h3>Walk-In Guests</h3>
+          <p>
+            Passing through Chitawira? Walk-ins are warmly welcomed subject to chair availability, or message ahead to
+            check current wait times.
+          </p>
+          <button type="button" class="text-link select-inquiry-btn" data-service="Walk-In Availability & Price List">
+            Check Walk-In &amp; Prices &rarr;
+          </button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking & Price Enquiry Form Section -->
+  <section class="section booking-section" id="booking">
+    <div class="container booking-layout">
+      <div class="booking-info">
+        <span class="eyebrow">Instant WhatsApp Desk</span>
+        <h2>Book an Appointment or Inquire About Prices</h2>
+        <p>
+          Complete the form and your structured details will open directly in WhatsApp addressed to
+          <strong>Oasis Beauty Hub (0995 840 200)</strong> for fast confirmation and pricing.
+        </p>
+
+        <div class="info-box">
+          <h3>What Happens Next?</h3>
+          <ol class="steps-list">
+            <li>Choose whether you are <strong>booking an appointment</strong> or <strong>inquiring about price charges</strong>.</li>
+            <li>For a <strong>Home Service</strong>, enter your address and attach or paste your <strong>Google Maps location</strong>, date, and time.</li>
+            <li>Tap <strong>Send via WhatsApp</strong> to review and dispatch your message immediately.</li>
+          </ol>
+        </div>
+
+        <div class="direct-contact-card">
+          <span>Direct WhatsApp &amp; Call</span>
+          <a href="https://wa.me/265995840200" target="_blank" rel="noopener noreferrer" class="phone-highlight">
+            +265 995 840 200 (0995 840 200)
+          </a>
+          <small>Location: Chitawira, Blantyre, Malawi</small>
+        </div>
+      </div>
+
+      <form class="booking-form" id="bookingForm" novalidate>
+        <!-- Request Type Switcher -->
+        <div class="form-group">
+          <label class="form-label">Request Type <span class="req">*</span></label>
+          <div class="segmented-control" role="group" aria-label="Request Type">
+            <button type="button" class="seg-btn active" data-request-type="Appointment Booking">
+              Book Appointment
+            </button>
+            <button type="button" class="seg-btn" data-request-type="Price Charge Enquiry">
+              Inquire Price Charges
+            </button>
+          </div>
+          <input type="hidden" id="requestType" name="requestType" value="Appointment Booking" />
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="clientName" class="form-label">Your Full Name <span class="req">*</span></label>
+            <input type="text" id="clientName" name="clientName" placeholder="e.g. Thandiwe Banda" required />
+          </div>
+
+          <div class="form-group">
+            <label for="clientPhone" class="form-label">Your Phone / WhatsApp <span class="req">*</span></label>
+            <input type="tel" id="clientPhone" name="clientPhone" placeholder="e.g. 0991 234 567" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="serviceSelect" class="form-label">Service Required <span class="req">*</span></label>
+            <select id="serviceSelect" name="serviceSelect" required>
+              <option value="" disabled selected>Select a beauty service</option>
+              <option value="Makeup">Makeup</option>
+              <option value="Nails">Nails</option>
+              <option value="Pedicure">Pedicure</option>
+              <option value="Waxing">Waxing</option>
+              <option value="Body Scrubbing">Body Scrubbing</option>
+              <option value="Wig Revamping">Wig Revamping</option>
+              <option value="Multiple Services / Bridal or Event Package">Multiple Services / Bridal or Event Package</option>
+            </select>
+          </div>
+
+          <div class="form-group" id="serviceOptionGroup">
+            <label for="serviceMode" class="form-label">Service Option <span class="req">*</span></label>
+            <select id="serviceMode" name="serviceMode">
+              <option value="Salon Visit (Chitawira)">Salon Visit (Chitawira)</option>
+              <option value="Home Service">Home Service</option>
+              <option value="Walk-In Inquiry">Walk-In Inquiry</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Home Service Conditional Fields (Location, Google Maps, Date & Time) -->
+        <div class="home-service-panel" id="homeServiceFields" hidden>
+          <div class="panel-header">
+            <strong>Home Service Details</strong>
+            <span>Address, Google Maps pin, date &amp; time</span>
+          </div>
+
+          <div class="form-group">
+            <label for="homeLocation" class="form-label">Home / Event Address &amp; Landmark <span class="req">*</span></label>
+            <input
+              type="text"
+              id="homeLocation"
+              name="homeLocation"
+              placeholder="e.g. Chitawira / Naperi / Sunnyside — house or landmark"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="googleMapsLink" class="form-label">Google Maps Location Link</label>
+            <div class="map-input-row">
+              <input
+                type="url"
+                id="googleMapsLink"
+                name="googleMapsLink"
+                placeholder="Paste Google Maps link or tap 'Use Current Pin'"
+              />
+              <button type="button" class="btn-map" id="useCurrentLocationBtn">
+                Use Current Pin
+              </button>
+            </div>
+            <div class="map-helper-bar">
+              <span id="mapStatusText" class="map-status">No map link attached yet.</span>
+              <a
+                id="previewMapLink"
+                href="https://maps.google.com/?q=Chitawira,+Blantyre,+Malawi"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="map-preview-link"
+              >
+                Open Google Maps &nearr;
+              </a>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="homeDate" class="form-label">Preferred Date <span class="req">*</span></label>
+              <input type="date" id="homeDate" name="homeDate" />
+            </div>
+
+            <div class="form-group">
+              <label for="homeTime" class="form-label">Preferred Time <span class="req">*</span></label>
+              <input type="time" id="homeTime" name="homeTime" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Salon / General Date & Time -->
+        <div class="form-row" id="generalScheduleFields">
+          <div class="form-group">
+            <label for="preferredDate" class="form-label">Preferred Date</label>
+            <input type="date" id="preferredDate" name="preferredDate" />
+          </div>
+
+          <div class="form-group">
+            <label for="preferredTime" class="form-label">Preferred Time</label>
+            <input type="time" id="preferredTime" name="preferredTime" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="notes" class="form-label">Notes, Style Preferences or Price Questions</label>
+          <textarea
+            id="notes"
+            name="notes"
+            rows="3"
+            placeholder="Share nail/makeup style ideas, wig length/condition, number of people, or specific price charges you want to ask about..."
+          ></textarea>
+        </div>
+
+        <p class="form-error" id="formError" role="alert" hidden></p>
+
+        <button type="submit" class="btn btn-gold btn-block">
+          Send via WhatsApp to 0995 840 200
+        </button>
+
+        <p class="form-disclaimer">
+          Opens WhatsApp with your booking or price inquiry neatly formatted for <strong>0995 840 200</strong>.
+        </p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Visit Us / Chitawira Location & Walk-In Info -->
+  <section class="section visit-section" id="visit">
+    <div class="container visit-grid">
+      <div>
+        <span class="eyebrow">Find Us</span>
+        <h2>Visit Oasis Beauty Hub in Chitawira</h2>
+        <p>
+          Located in <strong>Chitawira, Blantyre</strong>, Oasis Beauty Hub is designed as a welcoming space to unwind,
+          refresh, and look your best — whether you book ahead or walk in.
+        </p>
+        <ul class="visit-details">
+          <li><strong>Location:</strong> Chitawira, Blantyre, Malawi</li>
+          <li><strong>Bookings &amp; Price Enquiries:</strong> 0995 840 200 (WhatsApp &amp; Calls)</li>
+          <li><strong>Appointments:</strong> Online booking via WhatsApp, Home Service available, Walk-ins welcome</li>
+        </ul>
+        <div class="hero-actions">
+          <a
+            href="https://maps.google.com/?q=Chitawira,+Blantyre,+Malawi"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline"
+          >
+            View Chitawira on Google Maps
+          </a>
+        </div>
+      </div>
+
+      <div class="visit-card">
+        <h3>Services at a Glance</h3>
+        <div class="pill-list">
+          <span>Makeup</span>
+          <span>Nails</span>
+          <span>Pedicure</span>
+          <span>Waxing</span>
+          <span>Body Scrubbing</span>
+          <span>Wig Revamping</span>
+        </div>
+        <hr class="divider" />
+        <p class="small-note">
+          Need custom pricing for bridal parties, group home services, or multiple treatments? Use the booking form
+          above to request a tailored quote.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Oasis Beauty Hub</strong>
+        <p>Where Beauty Meets Luxury &bull; Chitawira, Blantyre</p>
+      </div>
+      <div class="footer-meta">
+        <span>WhatsApp: 0995 840 200</span>
+        <span>&copy; <span id="year"></span> Oasis Beauty Hub. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Icon-Only Button -->
+  <a
+    href="https://wa.me/265995840200?text=Hello%20Oasis%20Beauty%20Hub%2C%20I%20would%20like%20to%20inquire%20about%20services%20and%20prices."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-wa"
+    aria-label="Chat with Oasis Beauty Hub on WhatsApp"
+    title="Chat on WhatsApp"
+  >
+    <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+      <path
+        fill="currentColor"
+        d="M16.03 3C8.85 3 3 8.75 3 15.82c0 2.26.6 4.47 1.74 6.42L3 29l6.94-1.8a13.15 13.15 0 0 0 6.09 1.54h.01c7.18 0 13.02-5.75 13.02-12.82C29.06 8.75 23.22 3 16.03 3zm7.63 18.22c-.32.9-1.87 1.72-2.57 1.83-.67.1-1.52.14-2.45-.15-.56-.18-1.29-.42-2.22-.82-3.91-1.66-6.46-5.52-6.66-5.78-.2-.26-1.59-2.09-1.59-3.99 0-1.9 1.01-2.83 1.37-3.22.36-.39.78-.49 1.04-.49.26 0 .52.01.75.02.24.01.56-.09.88.67.32.78 1.1 2.64 1.2 2.83.1.19.16.41.03.67-.13.26-.2.41-.39.64-.2.22-.41.5-.59.67-.2.2-.4.41-.17.8.23.39 1.02 1.66 2.19 2.68 1.5 1.32 2.77 1.73 3.16 1.92.39.2.62.16.85-.1.23-.26.98-1.13 1.24-1.52.26-.39.52-.32.88-.19.36.13 2.29 1.07 2.68 1.26.39.2.65.29.75.46.1.16.1.95-.22 1.85z"
+      />
+    </svg>
+  </a>
+
+  <script src="app.js"></script>
+</body>
+</html>
